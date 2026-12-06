@@ -1200,6 +1200,13 @@
         "promoPrice": "2026",
         "discount": 6,
         "stock": 20
+      },
+      {
+        "date": "2026-12-06",
+        "originalPrice": "2140",
+        "promoPrice": "2026",
+        "discount": 6,
+        "stock": 20
       }
     ],
     "formattedName": "Premium — 4 personen"
@@ -2405,6 +2412,13 @@
         "promoPrice": "2187",
         "discount": 6,
         "stock": 1
+      },
+      {
+        "date": "2026-12-06",
+        "originalPrice": "2312",
+        "promoPrice": "2187",
+        "discount": 6,
+        "stock": 0
       }
     ],
     "formattedName": "VIP — 4 personen"
@@ -3610,6 +3624,13 @@
         "promoPrice": "2306",
         "discount": 6,
         "stock": 1
+      },
+      {
+        "date": "2026-12-06",
+        "originalPrice": "2436",
+        "promoPrice": "2306",
+        "discount": 6,
+        "stock": 1
       }
     ],
     "formattedName": "Premium — 6 Personen"
@@ -3803,6 +3824,13 @@
       },
       {
         "date": "2026-12-05",
+        "originalPrice": "1881",
+        "promoPrice": "1781",
+        "discount": 6,
+        "stock": 23
+      },
+      {
+        "date": "2026-12-06",
         "originalPrice": "1881",
         "promoPrice": "1781",
         "discount": 6,
@@ -4004,6 +4032,13 @@
         "promoPrice": "1959",
         "discount": 6,
         "stock": 18
+      },
+      {
+        "date": "2026-12-06",
+        "originalPrice": "2071",
+        "promoPrice": "1959",
+        "discount": 6,
+        "stock": 18
       }
     ],
     "formattedName": "Premium — 4 personen"
@@ -4197,6 +4232,13 @@
       },
       {
         "date": "2026-12-05",
+        "originalPrice": "2108",
+        "promoPrice": "1997",
+        "discount": 6,
+        "stock": 0
+      },
+      {
+        "date": "2026-12-06",
         "originalPrice": "2108",
         "promoPrice": "1997",
         "discount": 6,
@@ -4398,6 +4440,13 @@
         "promoPrice": "2068",
         "discount": 6,
         "stock": 1
+      },
+      {
+        "date": "2026-12-06",
+        "originalPrice": "2184",
+        "promoPrice": "2068",
+        "discount": 6,
+        "stock": 1
       }
     ],
     "formattedName": "Premium — 4 personen"
@@ -4591,6 +4640,13 @@
       },
       {
         "date": "2026-12-05",
+        "originalPrice": "2276",
+        "promoPrice": "2154",
+        "discount": 6,
+        "stock": 2
+      },
+      {
+        "date": "2026-12-06",
         "originalPrice": "2276",
         "promoPrice": "2154",
         "discount": 6,
@@ -4792,6 +4848,13 @@
         "promoPrice": "2388",
         "discount": 6,
         "stock": 0
+      },
+      {
+        "date": "2026-12-06",
+        "originalPrice": "2525",
+        "promoPrice": "2388",
+        "discount": 6,
+        "stock": 0
       }
     ],
     "formattedName": "VIP — 4 personen"
@@ -4985,6 +5048,13 @@
       },
       {
         "date": "2026-12-05",
+        "originalPrice": "2586",
+        "promoPrice": "2445",
+        "discount": 6,
+        "stock": 0
+      },
+      {
+        "date": "2026-12-06",
         "originalPrice": "2586",
         "promoPrice": "2445",
         "discount": 6,
@@ -5186,6 +5256,13 @@
         "promoPrice": "2630",
         "discount": 6,
         "stock": 0
+      },
+      {
+        "date": "2026-12-06",
+        "originalPrice": "2781",
+        "promoPrice": "2630",
+        "discount": 6,
+        "stock": 0
       }
     ],
     "formattedName": "VIP — 6 personen"
@@ -5379,6 +5456,13 @@
       },
       {
         "date": "2026-12-05",
+        "originalPrice": "2881",
+        "promoPrice": "2727",
+        "discount": 6,
+        "stock": 0
+      },
+      {
+        "date": "2026-12-06",
         "originalPrice": "2881",
         "promoPrice": "2727",
         "discount": 6,
@@ -5580,6 +5664,13 @@
         "promoPrice": "2375",
         "discount": 6,
         "stock": 1
+      },
+      {
+        "date": "2026-12-06",
+        "originalPrice": "2508",
+        "promoPrice": "2375",
+        "discount": 6,
+        "stock": 1
       }
     ],
     "formattedName": " — 6 personen"
@@ -5777,6 +5868,13 @@
         "promoPrice": "2630",
         "discount": 6,
         "stock": 1
+      },
+      {
+        "date": "2026-12-06",
+        "originalPrice": "2781",
+        "promoPrice": "2630",
+        "discount": 6,
+        "stock": 1
       }
     ],
     "formattedName": "VIP — 6 personen"
@@ -5970,6 +6068,13 @@
       },
       {
         "date": "2026-12-05",
+        "originalPrice": "4281",
+        "promoPrice": "4046",
+        "discount": 6,
+        "stock": 0
+      },
+      {
+        "date": "2026-12-06",
         "originalPrice": "4281",
         "promoPrice": "4046",
         "discount": 6,

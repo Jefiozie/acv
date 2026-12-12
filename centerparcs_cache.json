@@ -2481,8 +2481,8 @@
   },
   "HB1924": {
     "firstSeen": "2026-06-05T19:23:26.258Z",
-    "latestPromoPrice": "2291",
-    "latestOriginalPrice": "2439",
+    "latestPromoPrice": "2208",
+    "latestOriginalPrice": "2406",
     "history": [
       {
         "date": "2026-06-17",
@@ -3715,6 +3715,13 @@
         "promoPrice": "2291",
         "discount": 7,
         "stock": 0
+      },
+      {
+        "date": "2026-12-12",
+        "originalPrice": "2406",
+        "promoPrice": "2208",
+        "discount": 9,
+        "stock": 1
       }
     ],
     "formattedName": "Premium — 6 Personen"

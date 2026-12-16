@@ -2481,8 +2481,8 @@
   },
   "HB1924": {
     "firstSeen": "2026-06-05T19:23:26.258Z",
-    "latestPromoPrice": "2162",
-    "latestOriginalPrice": "2378",
+    "latestPromoPrice": "2142",
+    "latestOriginalPrice": "2379",
     "history": [
       {
         "date": "2026-06-17",
@@ -3727,6 +3727,13 @@
         "date": "2026-12-15",
         "originalPrice": "2378",
         "promoPrice": "2162",
+        "discount": 10,
+        "stock": 0
+      },
+      {
+        "date": "2026-12-16",
+        "originalPrice": "2379",
+        "promoPrice": "2142",
         "discount": 10,
         "stock": 0
       }

@@ -3750,6 +3750,13 @@
         "promoPrice": "1915",
         "discount": 10,
         "stock": 0
+      },
+      {
+        "date": "2026-12-19",
+        "originalPrice": "2105",
+        "promoPrice": "1915",
+        "discount": 10,
+        "stock": 0
       }
     ],
     "formattedName": "Premium — 6 Personen"
